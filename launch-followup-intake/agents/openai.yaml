@@ -1,0 +1,4 @@
+interface:
+  display_name: "Launch Follow-Up Intake"
+  short_description: "Route launch follow-up reminders by PIC."
+  default_prompt: "Use $launch-followup-intake to intake a purchased product and prepare PIC-based launch follow-up reminders."
